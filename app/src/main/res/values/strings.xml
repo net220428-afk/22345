@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">NeuroLoader</string>
+    <string name="app_title">NeuroLoader</string>
+    <string name="app_description">Загрузите нейросетевые модели в приложение через API.</string>
+    <string name="api_url_hint">https://example.com/api/models/upload</string>
+    <string name="select_model">Выбрать модель</string>
+    <string name="no_file_selected">Файл не выбран.</string>
+    <string name="status_idle">Статус: ожидание.</string>
+    <string name="status_uploading">Статус: загрузка...</string>
+    <string name="status_success">Статус: загрузка завершена.</string>
+    <string name="status_failed">Статус: ошибка загрузки.</string>
+</resources>
